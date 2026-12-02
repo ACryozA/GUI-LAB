@@ -26,19 +26,22 @@
 
 **1. Главное окно Painter**
 
-![Главное окно приложения](screenshots/main_window.png)
+<img width="992" height="1017" alt="image" src="https://github.com/user-attachments/assets/f654255b-8719-454b-b351-0b7ba6484fac" />
+
 
 _Рисунок 1 — Главное окно Painter_
 
 **2. Рисование на Canvas**
 
-![Рисование на Canvas](screenshots/drawing.png)
+<img width="989" height="1020" alt="image" src="https://github.com/user-attachments/assets/1d0867b5-eb95-454d-ab0e-784e3d70d8d9" />
 
 _Рисунок 2 — Рисование мышью_
 
 **3. Автоматически сохранённое изображение**
 
-![Автосохранение Canvas](screenshots/autosave.png)
+<img width="719" height="107" alt="image" src="https://github.com/user-attachments/assets/246e7a25-6972-4b15-abaa-78480186d551" />
+<img width="845" height="550" alt="image" src="https://github.com/user-attachments/assets/9971a47d-27df-492c-87a8-4f6e86af0e69" />
+
 
 _Рисунок 3 — Результат сохранения области рисования в PNG_
 
